@@ -1,4 +1,4 @@
-# Encrypt PDF 🔒
+# PDF Encrypter
 
 A clean and simple web application built with Python and Flask that allows users to upload a PDF file and securely lock it with a password.
 
